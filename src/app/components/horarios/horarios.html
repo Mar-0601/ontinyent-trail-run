@@ -1,1 +1,42 @@
-<p>horarios works!</p>
+
+<section id="horarios" class="seccion-horarios py-5">
+
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <p class="texto-etiqueta">ORGANIZA TU SEMANA</p>
+      <h2 class="titulo-seccion">Nuestros horarios</h2>
+      <p>Entrenamos juntos durante toda la semana.</p>
+    </div>
+
+    <div class="table-responsive">
+
+      <table class="table table-striped table-hover align-middle">
+
+        <thead class="table-dark">
+          <tr>
+            <th>Día</th>
+            <th>Actividad</th>
+            <th>Horario</th>
+            <th>Nivel</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          @for (horario of horarios; track horario.dia) {
+            <tr>
+              <td class="fw-bold">{{ horario.dia }}</td>
+              <td>{{ horario.actividad }}</td>
+              <td>{{ horario.hora }}</td>
+              <td>{{ horario.nivel }}</td>
+            </tr>
+          }
+        </tbody>
+
+      </table>
+
+    </div>
+
+  </div>
+
+</section>
