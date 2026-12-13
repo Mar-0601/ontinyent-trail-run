@@ -1,0 +1,48 @@
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.65)),
+    url('https://images.unsplash.com/photo-1551632811-561732d1e306?w=1920');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 120px 0 70px;
+}
+
+.hero-contenido {
+  text-align: left;
+}
+
+.hero-etiqueta {
+  color: #c4d6a5;
+  font-weight: 700;
+  letter-spacing: 3px;
+  font-size: 0.85rem;
+}
+
+.hero h1 {
+  font-size: clamp(3.5rem, 8vw, 7rem);
+  font-weight: 900;
+  line-height: 1;
+  margin: 25px 0;
+}
+
+.hero-descripcion {
+  font-size: 1.2rem;
+  max-width: 550px;
+  margin-bottom: 30px;
+  line-height: 1.7;
+}
+
+.hero .btn {
+  background-color: #526d50;
+  border-color: #526d50;
+}
+
+.hero .btn:hover {
+  background-color: #3e563d;
+  border-color: #3e563d;
+}

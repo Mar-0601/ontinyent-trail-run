@@ -1,0 +1,41 @@
+
+<section id="actividades" class="container py-5">
+
+  <div class="text-center mb-5">
+    <p class="texto-etiqueta">ENTRENA CON NOSOTROS</p>
+    <h2 class="titulo-seccion">Nuestras actividades</h2>
+    <p>Encuentra tu camino y disfruta de la montaña.</p>
+  </div>
+
+  <div class="row g-4">
+
+    @for (actividad of actividades; track actividad.nombre) {
+      <div class="col-12 col-md-6 col-lg-3">
+
+        <div class="card tarjeta-actividad h-100">
+
+          <img
+            [src]="actividad.imagen"
+            class="card-img-top"
+            [alt]="actividad.nombre">
+
+          <div class="card-body d-flex flex-column">
+
+            <span class="badge text-bg-success mb-3 align-self-start">
+              {{ actividad.nivel }}
+            </span>
+
+            <h5 class="card-title">{{ actividad.nombre }}</h5>
+
+            <p class="card-text">{{ actividad.descripcion }}</p>
+
+          </div>
+
+        </div>
+
+      </div>
+    }
+
+  </div>
+
+</section>
