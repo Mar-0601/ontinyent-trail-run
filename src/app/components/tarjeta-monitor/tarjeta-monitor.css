@@ -1,0 +1,30 @@
+.tarjeta-monitor {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.tarjeta-monitor:hover {
+  transform: translateY(-7px);
+}
+
+.tarjeta-monitor img {
+  height: 280px;
+  object-fit: cover;
+}
+
+.tarjeta-monitor .card-title {
+  color: #292929;
+  font-weight: 700;
+}
+
+.tarjeta-monitor .badge {
+  background-color: #526d50 !important;
+}
+
+.tarjeta-monitor .card-text {
+  color: #666;
+  line-height: 1.6;
+}

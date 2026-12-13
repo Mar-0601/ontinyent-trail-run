@@ -1,1 +1,19 @@
-<p>tarjeta-monitor works!</p>
+<div class="card tarjeta-monitor h-100">
+  <img
+    [src]="monitor.imagen"
+    [alt]="monitor.nombre"
+    class="card-img-top"
+  >
+
+  <div class="card-body text-center">
+    <h5 class="card-title">{{ monitor.nombre }}</h5>
+
+    <span class="badge text-bg-success mb-3">
+      {{ monitor.especialidad }}
+    </span>
+
+    <p class="card-text">
+      {{ monitor.descripcion }}
+    </p>
+  </div>
+</div>

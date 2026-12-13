@@ -1,1 +1,19 @@
-<p>monitores works!</p>
+<section id="monitores" class="container py-5">
+
+  <div class="text-center mb-5">
+    <p class="texto-etiqueta">NUESTRO EQUIPO</p>
+    <h2 class="titulo-seccion">Conoce a nuestros monitores</h2>
+    <p>Un equipo preparado para acompañarte en cada paso.</p>
+  </div>
+
+  <div class="row g-4">
+
+    @for (monitor of monitores; track monitor.nombre) {
+      <div class="col-12 col-md-6 col-lg-4">
+        <app-tarjeta-monitor [monitor]="monitor"></app-tarjeta-monitor>
+      </div>
+    }
+
+  </div>
+
+</section>
