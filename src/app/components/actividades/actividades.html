@@ -24,6 +24,15 @@
             <span class="badge text-bg-success mb-3 align-self-start">
               {{ actividad.nivel }}
             </span>
+            @if (actividad.plazasDisponibles) {
+  <span class="badge bg-success mb-3 align-self-start">
+    Plazas disponibles
+  </span>
+} @else {
+  <span class="badge bg-danger mb-3 align-self-start">
+    Actividad completa
+  </span>
+}
 
             <h5 class="card-title">{{ actividad.nombre }}</h5>
 

@@ -40,6 +40,10 @@
   line-height: 1.6;
 }
 
-.tarjeta-actividad .badge {
+.tarjeta-actividad .badge.bg-success {
   background-color: #526d50 !important;
+}
+
+.tarjeta-actividad .badge.bg-danger {
+  background-color: #c0392b !important;
 }
